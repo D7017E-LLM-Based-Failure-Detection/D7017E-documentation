@@ -7,6 +7,11 @@
 Newest first. Format and rules: [people/README.md](README.md).
 
 <!-- Add new entries directly below this line -->
+- 2026-11-22 — G1 — Finished working on the testing machine: adressed edge cases to avoid any type of collision between testing and distribution during a handover.
+- 2026-11-20 — G1 — Check in meeting with the group and Prof. Parnes. Worked the rest of the afternoon in the lab with Eric on the testing machine in EAE and also how to convert the XML files that describe the programs to ontologies, i.e., EAE2KG.
+- 2026-11-19 — G1 — Full group meeting with the supervisors. Some troubleshooting in the lab. Also verified the code on the machine for the first time.
+- 2026-11-17 — G1 — Looked at the code and documentatino for Sandeep's second version of festo-mps-400.
+- 2026-11-16 — G1 — Reviewed [PR #1](https://github.com/D7017E-LLM-Based-Failure-Detection/ttt-MPS/pull/1#event-36279449297). Met with others from G1 in the lab and connected the controllers for station 2 and 6 to the machines.
 - 2026-11-15 — G1 — Reviewed the knowledge tranfer file in preparation for tomorrow's work in the lab with Station 1, 2 and possibly 6. Started working on a solution for the Conveyor belt.
 - 2026-11-14 — G1 — Started studying the knowledge transfer doc from yesterday.
 - 2026-11-13 — G1 — Connected the PLCs in the lab for the conveyor belt and observed the supervisor creation of an EAE solution to test the I/Os of the machines. The work has been documented [here](https://github.com/D7017E-LLM-Based-Failure-Detection/D7017E-documentation/blob/main/groups/g1-testbed-telemetry-tinyml/knowledge-transfer.pdf) as knowledge-transfer.
