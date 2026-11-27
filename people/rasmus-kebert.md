@@ -7,6 +7,9 @@
 Newest first. Format and rules: [people/README.md](README.md).
 
 <!-- Add new entries directly below this line -->
+- 2026-11-22 — G2 — Compared fixed and adaptive RAG with MCP and designed a shared observability and evaluation plan.
+- 2026-11-17 — G2 — Improved API error handling, input validation, entity-retrieval timeouts, and the end-to-end setup guides.
+- 2026-11-16 — G2 — Reconciled branch changes, restored shared MAESTRO and time-series content, and removed obsolete RAG files.
 - 2026-11-15 — G2 — Added schema-retrieval tests, Ruff linting, CI checks, and GitHub Container Registry publishing.
 - 2026-11-13 — G2 — Refactored entity and schema retrieval, added unit tests, and separated local and Docker GraphDB configuration.
 - 2026-11-11 — G2 — Updated the system architecture with a Pizza example and mapped the project's technical flow.
