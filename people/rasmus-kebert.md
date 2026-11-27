@@ -7,6 +7,10 @@
 Newest first. Format and rules: [people/README.md](README.md).
 
 <!-- Add new entries directly below this line -->
+- 2026-11-06 — G2 — Traced the backend-to-GraphDB call flow and tested Pizza and lifting-luggage questions through the API.
+- 2026-11-05 — G2 — Generalized the entity and schema retrieval pipeline, added the FastAPI and GraphDB Docker stack, and documented the RAG architecture.
+- 2026-11-04 — G2 — Added minimal FastAPI endpoints for asking questions and running Pizza evaluations.
+- 2026-11-02 — G2 — Evaluated Pizza question failures and debugged schema sufficiency, OWL context, SPARQL generation, and token usage.
 - 2026-10-30 — G2 — Refactored the RAG call chain, added evaluation limits, and fixed schema-query and entity-expansion errors.
 - 2026-10-28 — G2 — Updated the activity logs.
 - 2026-10-27 — G2 — Added LLM token-usage tracking to support RAG pipeline evaluation.
