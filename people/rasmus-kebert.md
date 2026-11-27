@@ -7,6 +7,11 @@
 Newest first. Format and rules: [people/README.md](README.md).
 
 <!-- Add new entries directly below this line -->
+- 2026-11-15 — G2 — Added schema-retrieval tests, Ruff linting, CI checks, and GitHub Container Registry publishing.
+- 2026-11-13 — G2 — Refactored entity and schema retrieval, added unit tests, and separated local and Docker GraphDB configuration.
+- 2026-11-11 — G2 — Updated the system architecture with a Pizza example and mapped the project's technical flow.
+- 2026-11-10 — G2 — Verified the project startup, API-key configuration, and frontend access to the backend API.
+- 2026-11-09 — G2 — Added three Pizza evaluation datasets and configurable model inputs while reorganizing the RAG pipeline components.
 - 2026-11-06 — G2 — Traced the backend-to-GraphDB call flow and tested Pizza and lifting-luggage questions through the API.
 - 2026-11-05 — G2 — Generalized the entity and schema retrieval pipeline, added the FastAPI and GraphDB Docker stack, and documented the RAG architecture.
 - 2026-11-04 — G2 — Added minimal FastAPI endpoints for asking questions and running Pizza evaluations.
