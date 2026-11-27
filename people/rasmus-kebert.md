@@ -7,6 +7,8 @@
 Newest first. Format and rules: [people/README.md](README.md).
 
 <!-- Add new entries directly below this line -->
+- 2026-11-26 — G2 — Added package-registry deployment support for MCP and lifting luggage and moved the RAG Dockerfile into the knowledge component.
+- 2026-11-24 — G2 — Integrated frontend evaluation settings, configured CORS, moved to license-free GraphDB 10, and added API health checks.
 - 2026-11-22 — G2 — Compared fixed and adaptive RAG with MCP and designed a shared observability and evaluation plan.
 - 2026-11-17 — G2 — Improved API error handling, input validation, entity-retrieval timeouts, and the end-to-end setup guides.
 - 2026-11-16 — G2 — Reconciled branch changes, restored shared MAESTRO and time-series content, and removed obsolete RAG files.
