@@ -7,9 +7,15 @@
 Newest first. Format and rules: [people/README.md](README.md).
 
 <!-- Add new entries directly below this line -->
+- 2026-11-29 — G1 — Spent some time looking into the machines for station 2 (Handling and Processing) even though they won't be used as there isn't be enough time to create a data model for them.
+- 2026-11-27 — G1 — Went by the lab to test see how to work with the Handling machine but the lab was busy, Alazar was there setting up node-red for real time data so I didn't really do anything.
+- 2026-11-26 — ALL — Meeting with the supervisor in which we decided to stop here and aim to integrate the work of all groups. Participated at brief full group meeting in the lab after that and created a couple of data files G2.
+- 2026-11-25 — G1 — Updated the logic for the handshakes between Distributing and Testing and also between Testing and the Conveyor. Both got tested on the rig. 
+- 2026-11-24 — G1 — Worked in the lab with Eric. Mapped I/Os of the conveyor belt to the respective component and started testing the conveyor belt CAT on the hardware. A supervisor came by and found some issues while station 1 was being showcased and then gave me some pointers on how to handle the handshake between the machines.
+- 2026-11-23 — G1 — Went to the lab to verify the work done for testing during the weekend. Also looked into a generic CAT for all stop points belonging to the conveyor belt.
 - 2026-11-22 — G1 — Finished working on the testing machine: adressed edge cases to avoid any type of collision between testing and distribution during a handover.
-- 2026-11-20 — G1 — Check in meeting with the group and Prof. Parnes. Worked the rest of the afternoon in the lab with Eric on the testing machine in EAE and also how to convert the XML files that describe the programs to ontologies, i.e., EAE2KG.
-- 2026-11-19 — G1 — Full group meeting with the supervisors. Some troubleshooting in the lab. Also verified the code on the machine for the first time.
+- 2026-11-20 — ALL — Check in meeting with the group and the Professor. Worked the rest of the afternoon in the lab with Eric on the testing machine in EAE and also how to convert the XML files that describe the programs to ontologies, i.e., EAE2KG.
+- 2026-11-19 — ALL — Full group meeting with the supervisors. Some troubleshooting in the lab. Also verified the code on the machine for the first time.
 - 2026-11-17 — G1 — Looked at the code and documentatino for Sandeep's second version of festo-mps-400.
 - 2026-11-16 — G1 — Reviewed [PR #1](https://github.com/D7017E-LLM-Based-Failure-Detection/ttt-MPS/pull/1#event-36279449297). Met with others from G1 in the lab and connected the controllers for station 2 and 6 to the machines.
 - 2026-11-15 — G1 — Reviewed the knowledge tranfer file in preparation for tomorrow's work in the lab with Station 1, 2 and possibly 6. Started working on a solution for the Conveyor belt.
