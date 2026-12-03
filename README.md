@@ -27,9 +27,15 @@ entry link to this one (`README.md#YYYY-MM-DD-slug`). No names or titles here: t
 log is about the team's work. Who did what goes in your own log.
 
 <!-- Add new entries directly below this line -->
+- <a id="2026-12-02-project-alignment"></a>2026-12-02 — ALL — Met as a full project group to align on project status and remaining work.
+- <a id="2026-12-02-tatiana-followup"></a>2026-12-02 — G2 — Met with Tatiana, followed by an internal meeting to discuss the outcomes and next steps.
+- <a id="2026-12-01-lab-discussion"></a>2026-12-01 — G2 — Met with Måns to discuss a potential lab based on the project.
+- <a id="2026-11-30-internal-progress"></a>2026-11-30 — G2 — Held an internal progress meeting to review the group's status and remaining work.
+- <a id="2026-11-19-sprint-planning"></a>2026-11-19 — G2 — Held a sprint review and planning meeting.
 - 2026-11-13 — G1 — Meeting with Sandeep in the lab.
 - 2026-11-12 — ALL — Group meeting with the supervisors.
 - 2026-11-11 — G1 — Continued wiring the PLCs in the lab.
+- <a id="2026-11-11-tracer-demo"></a>2026-11-11 — G2 — Met with Evgeny to demonstrate the tracer.
 - 2026-11-10 — ALL — Delta presentation.
 - 2026-11-09 — G1 — Meeting with Sandeep in the lab.
 - 2026-11-06 — ALL — Workshop with the other project group and members of the supervisor's research group.
