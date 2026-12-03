@@ -7,6 +7,12 @@
 Newest first. Format and rules: [people/README.md](README.md).
 
 <!-- Add new entries directly below this line -->
+- 2026-12-02 — G2 — Met with the whole group to discuss the remaining project work.
+- 2026-12-02 — G2 — Configured split DNS so that RAG and MCP could be accessed behind the VPN.
+- 2026-12-01 — G2 — Updated documentation and finalized the Kubernetes cluster.
+- 2026-12-01 — G2 — Met to discuss a potential lab with a PhD researcher based on our work.
+- 2026-11-30 — G2 — Met with the group and continued setting up the Kubernetes cluster.
+- 2026-11-27 — G2 — Continued setting up the Kubernetes cluster and added a package registry for MCP.
 - 2026-11-26 — G2 — Added package-registry deployment support for MCP and lifting luggage and moved the RAG Dockerfile into the knowledge component.
 - 2026-11-24 — G2 — Integrated frontend evaluation settings, configured CORS, moved to license-free GraphDB 10, and added API health checks.
 - 2026-11-22 — G2 — Compared fixed and adaptive RAG with MCP and designed a shared observability and evaluation plan.
@@ -16,7 +22,7 @@ Newest first. Format and rules: [people/README.md](README.md).
 - 2026-11-13 — G2 — Refactored entity and schema retrieval, added unit tests, and separated local and Docker GraphDB configuration.
 - 2026-11-11 — G2 — Updated the system architecture with a Pizza example and mapped the project's technical flow.
 - 2026-11-10 — G2 — Verified the project startup, API-key configuration, and frontend access to the backend API.
-- 2026-11-09 — G2 — Added three Pizza evaluation datasets and configurable model inputs while reorganizing the RAG pipeline components.
+- 2026-11-09 — G2 — Added two Pizza evaluation datasets containing three question sets and configurable model inputs while reorganizing the RAG pipeline components.
 - 2026-11-06 — G2 — Traced the backend-to-GraphDB call flow and tested Pizza and lifting-luggage questions through the API.
 - 2026-11-05 — G2 — Generalized the entity and schema retrieval pipeline, added the FastAPI and GraphDB Docker stack, and documented the RAG architecture.
 - 2026-11-04 — G2 — Added minimal FastAPI endpoints for asking questions and running Pizza evaluations.
